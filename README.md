@@ -77,6 +77,10 @@ Máy không chạy được 3D thì trang tự dùng ảnh phẳng.
 - **Điểm 5,0 từ 69 đánh giá** của D3K2 và **4,9 từ 156 đánh giá** của váng sữa canxi lấy từ dữ liệu Shopee của shop, ngày 21/09/2026. Chủ shop không muốn hiện tổng số lượt mua.
 - **Váng sữa canxi trong combo** (phần `#vang-sua`) ghi theo hồ sơ 3023/2024/ĐKSP: gói bột, trẻ trên 2 tuổi. Không ghi "hữu cơ", "từ 1 tuổi".
 - **Video chị Hương** (phần `#video`, file `video/chi-huong-d3k2.mp4`) cắt từ "vd chi huong d3k2.mp4" chủ shop gửi trên Drive ngày 09/12/2026 (https://drive.google.com/file/d/1joTxFpMrjtqtMV-8aQD2wI4iPx5eZYcm/view). Giữ các đoạn 0:00–0:29, 0:36–1:38, 1:50–1:57, 2:02–2:10, 2:17–2:21 của bản gốc. Đã bỏ các đoạn nói "tim mạch", "phát triển chiều cao", "không một đồng quảng cáo" và tên shop khác. Chủ shop chọn cắt ngày 09/12/2026. Video chỉ tải khi khách bấm (`preload="none"`), không tính vào tải lần đầu.
+- **Ảnh thật của lọ** (thêm 09/12/2026):
+  - `img/chi-huong-lo.webp`: khung hình chị Hương cầm lọ trong video chị Hương ở trên.
+  - `img/lo-ke.webp`: mặt sau lọ có nhãn phụ tiếng Việt và mã QR, ảnh trên trang sản phẩm D3K2 của Polome.
+  - `img/lo-truoc.webp`: mặt trước lọ, ảnh trên trang sản phẩm D3K2 của Polome.
 - Trong video, chị Hương nói "ông bà 1 giọt" và nhắc ý "nhiều bố mẹ nghĩ chỉ dùng cho sơ sinh"; chú thích dưới video ghi lại đúng liều 0,5ml và tuổi từ 1 tuổi.
 - Các video chị Hương về men sysy + D3K2, canxi + D3K2 + men sysy và váng sữa canxi **không dùng** cho trang này: phần lớn nói tăng chiều cao, tăng cân, tim mạch, "hữu cơ" hoặc liều 2 gói/ngày, khác hồ sơ công bố.
 - Font Be Vietnam Pro dùng giấy phép SIL Open Font License 1.1.
